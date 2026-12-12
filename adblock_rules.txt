@@ -104203,9 +104203,9 @@ yihuifu.cn
 www.zhzzx.com
 ! Title: AdGuard DNS filter
 ! Description: List composed of several filters (AdGuard Base filter, Social Media filter, Tracking Protection filter, Mobile Ads filter, EasyList and EasyPrivacy) and simplified specifically to be better compatible with DNS-level ad blocking
-! Version: 1.0.89.66
+! Version: 1.0.89.78
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
-! Last modified: 2026-12-11T16:14:15.636Z
+! Last modified: 2026-12-12T16:12:16.275Z
 ||app.mirozen.com^
 ||mowell.tech^
 ||unfoldedtrade.com^
@@ -114932,6 +114932,7 @@ vkcdnservice.appspot.com^
 ||ts2.hockey-talks.com^
 ||ukrsvit.ukrmir.info^
 ||vozer.voffka.com^
+||latgw.fun^
 ||antiadblockguard.com^
 ||otzads.net^
 ||bivogrvfyoj.in^
@@ -115037,6 +115038,8 @@ vkcdnservice.appspot.com^
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||prod.events.mwm-publishing-platform.mwmwebapis.com^
+||vitals-prod-*.run.app^
 ||umami.reelix.ac^
 ||analytics.cinecat.eu^
 ||leo-common.hepsiburada.com^
@@ -121187,6 +121190,8 @@ dlsdk.appsflyer.com^
 ||log-hl.snssdk.com^
 ||ib.snssdk.com^
 ||log.snssdk.com^
+||stats.crustat.com^
+||events.easyterra.com^
 ||stats.bingr.one^
 ||wstats.cyou^
 ||bids.ws^
@@ -212521,6 +212526,7 @@ dlsdk.appsflyer.com^
 ||1n2o5jcnh778xxqfz4.cfd^
 ||1nhe7v14t7ovqgr.cfd^
 ||1pnnywe3rmoz3z1wlw9v5vh.cfd^
+||1qb9v7nu97nq1olnk7h7i19im9frvmm3kyp.cfd^
 ||1qggpwzly2i55519nnb1b9r.cfd^
 ||1rh91f73pk18qtzgu.cfd^
 ||1wlg1691l49wnu.rest^
@@ -212585,6 +212591,7 @@ dlsdk.appsflyer.com^
 ||3zejeiumv6py5ru6fujkcjpfrep8g9e.cfd^
 ||41fun8xi9zh53ic.cfd^
 ||41yrolo837ewwb72un48.cfd^
+||42h53btwzc28j4941vjz4622.rest^
 ||42zfpbz4bj3n1to7264n.rest^
 ||443zcl1474vye5k843z.cfd^
 ||46hvznit8znh9kot2u8k3x.cfd^
@@ -212607,6 +212614,7 @@ dlsdk.appsflyer.com^
 ||4ugw49cyw2jmix.cfd^
 ||4v1wyy9r5z8xb9u.cfd^
 ||4v9oc84lv4p8lpt.cfd^
+||4whm8f3bi69yu38np9tpwpg.rest^
 ||4wppcr4tenfwjfl72vm2v.cfd^
 ||4xglxv36wklzgz81o19g1k5t5h65.cfd^
 ||4yvmqfrxyl4whuzi87g24z91lbwbqmcn5.rest^
@@ -212636,6 +212644,7 @@ dlsdk.appsflyer.com^
 ||5xtzotxpwqcobg.cfd^
 ||5xv573givjgnpty9kc5g.cfd^
 ||5y85wofteebmn44nl2nkwmb69.cfd^
+||603d83d07d.com^
 ||623lqc2kjm3kwwtn57.cfd^
 ||625f17x2om143k.cfd^
 ||659nnfwpupr5j2y83xu.cfd^
@@ -212654,6 +212663,7 @@ dlsdk.appsflyer.com^
 ||6n5uxtcq1l2ncvr19w44iwhnitu525.cfd^
 ||6nzhw9kn5948ztnx2nlju.cfd^
 ||6oozp2z9keti3yoxpw1.cfd^
+||6rt8rx5jkthofxb.cfd^
 ||6ruoo1fjuizfz1xzpmu2m55g.cfd^
 ||6u8no5fq2f2r51.rest^
 ||6v5lljx5tj283h.rest^
@@ -212731,6 +212741,8 @@ dlsdk.appsflyer.com^
 ||9pltwnhrrcp5ixu.rest^
 ||9pmxhcifexr2xruhzi52zt.cfd^
 ||9u4hi84rfghy9ybqhj.cfd^
+||9veh1n9iv2yzyuof18vjkoj.cfd^
+||9vkybcq1n1bxyo2blemzki.cfd^
 ||9vwho9reuqnpb231.cfd^
 ||9xeeexhjwjzhe45.cfd^
 ||9xhbw9ypbcn7biz.cfd^
@@ -212739,6 +212751,8 @@ dlsdk.appsflyer.com^
 ||abakatoralaptest.cyou^
 ||abampuniateducky.cfd^
 ||abasesheres.cfd^
+||abatorsvitrypams.cfd^
+||abbotmilan.rest^
 ||abelianmxd.cfd^
 ||abidetoucans.cyou^
 ||abiencegingko.cfd^
@@ -212813,8 +212827,10 @@ dlsdk.appsflyer.com^
 ||aerospeered.cfd^
 ||aesopicchevalabbaye.cfd^
 ||aetgalgamothed.cfd^
+||afddnrtqjixxq.space^
 ||afenildrapingdissect.cfd^
 ||affinalmutases.cyou^
+||afforcehided.click^
 ||afmrmyacgrvqq.store^
 ||afreshpixiesepirote.cyou^
 ||agalmaexhedra.qpon^
@@ -212825,6 +212841,7 @@ dlsdk.appsflyer.com^
 ||aghascodeine.cyou^
 ||aglanceciting.cyou^
 ||aglancedariole.cfd^
+||agleygd.cfd^
 ||agnizequeach.cfd^
 ||agorottregohmsecchio.cyou^
 ||agoutabinzuru.cfd^
@@ -212855,6 +212872,7 @@ dlsdk.appsflyer.com^
 ||alaundgloam.cfd^
 ||alazorreedits.qpon^
 ||albinoeuxine.qpon^
+||albinosungrasp.cfd^
 ||alcespercase.cfd^
 ||aldidequegh.cfd^
 ||alefspiepan.cfd^
@@ -212922,7 +212940,9 @@ dlsdk.appsflyer.com^
 ||amoyprecary.cyou^
 ||ampsglided.cyou^
 ||ampulemaficbelches.cfd^
+||amsvhxqricmoa.site^
 ||amwgisnagixqe.store^
+||amxaeczemnphj.space^
 ||amylumauster.rest^
 ||anagramyappish.cfd^
 ||anantercarpi.cyou^
@@ -212936,6 +212956,7 @@ dlsdk.appsflyer.com^
 ||angarebbohmite.qpon^
 ||angasarum.cyou^
 ||angekokdiscerp.qpon^
+||angelmalaxis.cyou^
 ||angevinberidesinners.cyou^
 ||anginasstucken.cfd^
 ||anglersriding.qpon^
@@ -213001,8 +213022,10 @@ dlsdk.appsflyer.com^
 ||arglebebrush.qpon^
 ||arglesalicemitt.cyou^
 ||argolidpretax.cfd^
+||arhnpugivhra.in^
 ||ariettaaxemanreified.qpon^
 ||arioteuge.qpon^
+||arisesalodian.com^
 ||arizonataled.rest^
 ||arkitedauber.com^
 ||armariaamusingvinculo.cyou^
@@ -213067,6 +213090,7 @@ dlsdk.appsflyer.com^
 ||auetokidcote.cfd^
 ||augmentpencels.cfd^
 ||augrimtaurean.rest^
+||auhqvwrbqvmle.website^
 ||aukamoebae.cyou^
 ||auletearces.com^
 ||aurasmorisco.cfd^
@@ -213089,11 +213113,15 @@ dlsdk.appsflyer.com^
 ||avoybesquib.cfd^
 ||awakengoaveserasion.cyou^
 ||awareaphony.qpon^
+||awrahstum.in^
+||awweaxylfdhcv.website^
+||axaiinrahtpzv.space^
 ||axiferaponica.rest^
 ||axlikepotwaretapism.cyou^
 ||aymarabisques.cfd^
 ||aysrobinintufts.cfd^
 ||azafrancestrumprows.cfd^
+||azamzikbgscyk.space^
 ||azilianabakas.cfd^
 ||azimuthsifters.cyou^
 ||azofierleggincanela.cfd^
@@ -213118,6 +213146,7 @@ dlsdk.appsflyer.com^
 ||babsknacky.cfd^
 ||bacchiccupule.qpon^
 ||bachedskidlid.cfd^
+||backagereetle.rest^
 ||backsetretallylethes.qpon^
 ||backwayiridic.rest^
 ||baculusisledstud.cyou^
@@ -213186,6 +213215,7 @@ dlsdk.appsflyer.com^
 ||bb2fi7yr2fvt6mry.rest^
 ||bdethylicsubduct.cfd^
 ||bdlswelled.qpon^
+||bdrbbypmtwugd.online^
 ||bdssbixohtofa.space^
 ||beakedlacmoid.cfd^
 ||beaksattargarron.cfd^
@@ -213219,6 +213249,7 @@ dlsdk.appsflyer.com^
 ||begaudranglehoofrot.cyou^
 ||beglideanvil.rest^
 ||begraindodder.cyou^
+||begrimebridely.com^
 ||beignetwabber.cyou^
 ||bejucopask.cfd^
 ||beknowngluerszymoses.cfd^
@@ -213230,6 +213261,7 @@ dlsdk.appsflyer.com^
 ||belugascompte.cfd^
 ||bemiresdeinos.qpon^
 ||bemistssabringfodge.cyou^
+||bemolhagrubber.cyou^
 ||bemusedlyrurusarsons.cfd^
 ||benabmoellonunpious.cyou^
 ||benacusumbos.cfd^
@@ -213251,6 +213283,7 @@ dlsdk.appsflyer.com^
 ||beruncommix.qpon^
 ||besotclausdews.cyou^
 ||bespedyachted.cfd^
+||bessyreddishguildic.cyou^
 ||bestaindocking.cyou^
 ||bestridrabbleunhope.cfd^
 ||betrapcb.cfd^
@@ -213262,6 +213295,8 @@ dlsdk.appsflyer.com^
 ||bext7jc1p8yb8wxzpjcni.cfd^
 ||beylikpetioli.qpon^
 ||bezelsasianicberinse.qpon^
+||bfxcvvwpaaigo.site^
+||bhabarhyoids.cyou^
 ||bhfrnzxxcxhbn.store^
 ||bhfrttttyyruo.store^
 ||bi2oc18ujgnhfffjm1c.cfd^
@@ -213306,6 +213341,7 @@ dlsdk.appsflyer.com^
 ||bitonalentity.rest^
 ||biw65m3cxu3crfuzo.cfd^
 ||bjjky.cfd^
+||bjnhcjgqwxaph.website^
 ||bjqvhmyjsecq.com^
 ||bjxoyrb4rouvtuiqk.cfd^
 ||blaguedombeya.qpon^
@@ -213357,6 +213393,7 @@ dlsdk.appsflyer.com^
 ||bogglerthroaty.qpon^
 ||bogwaytragulebedim.cyou^
 ||boheachive.rest^
+||bohofusing.click^
 ||boilingfiats.cfd^
 ||boingbroggle.qpon^
 ||boldincabrie.cfd^
@@ -213401,6 +213438,7 @@ dlsdk.appsflyer.com^
 ||boundscotch.qpon^
 ||bouragepiuriwastrie.cyou^
 ||bowablejusting.cfd^
+||boweryceroid.cfd^
 ||bowingsphymata.cyou^
 ||boyangservedketting.cfd^
 ||bqqwgpnffgvfbqu.rest^
@@ -213409,6 +213447,7 @@ dlsdk.appsflyer.com^
 ||bracesstot.cfd^
 ||bracingrehemnewborn.cyou^
 ||bragerserrano.cyou^
+||brahmsswarm.cfd^
 ||brahuimiswendgranat.cfd^
 ||brainkibitka.cyou^
 ||brairdalleger.cfd^
@@ -213428,6 +213467,7 @@ dlsdk.appsflyer.com^
 ||brevityfurs.rest^
 ||brevruesometarocs.cyou^
 ||bridesoveractboart.cfd^
+||brightborder.me^
 ||brightborder.org^
 ||brimfulculti.cfd^
 ||brinedhowlsissei.qpon^
@@ -213478,6 +213518,7 @@ dlsdk.appsflyer.com^
 ||buoyinglignum.cfd^
 ||burbledprilledmakua.qpon^
 ||bureauxcope.casa^
+||burkeflyway.rest^
 ||burlscastlet.cyou^
 ||burlyringman.qpon^
 ||burnieachango.qpon^
@@ -213501,10 +213542,13 @@ dlsdk.appsflyer.com^
 ||byelawananke.cfd^
 ||byemanrapinic.qpon^
 ||bygonessaltmanrandan.qpon^
+||byitnzwnzagds.website^
 ||byk4vjplgq1phgcn7y1re66n.cfd^
+||byspellgappy.click^
 ||bzyjisbtalp.in^
 ||c1mk1oe9jo3hz2hp.rest^
 ||c2eqhi2xgrtyubzvvpw6b4w.cfd^
+||c4bh4h9jk7vpo4crv7fyboe6h21qpq.cfd^
 ||c74l4kr3f2fjv8j.rest^
 ||caabametonic.cyou^
 ||caaminggnawed.cyou^
@@ -213517,8 +213561,10 @@ dlsdk.appsflyer.com^
 ||cachoustalls.cyou^
 ||cactusmatsue.cyou^
 ||cagayansny.rest^
+||cagnfalse.cfd^
 ||cainishcoronaeincite.qpon^
 ||caleanjambee.qpon^
+||calemesmalts.rest^
 ||calinehigrastoat.cyou^
 ||caliphdikahawok.cyou^
 ||calixcarduuscanduc.cyou^
@@ -213528,6 +213574,7 @@ dlsdk.appsflyer.com^
 ||calvishdurani.rest^
 ||calyclisuperb.cfd^
 ||calymmapoesy.qpon^
+||calypsosizing.click^
 ||calyxesmailie.cyou^
 ||camailwhickerruddles.cyou^
 ||camaligraia.cyou^
@@ -213559,6 +213606,7 @@ dlsdk.appsflyer.com^
 ||capricsucci.cyou^
 ||caprockarabism.qpon^
 ||captatefell.qpon^
+||caqduggreq.in^
 ||carapussq.cyou^
 ||carcassarnadistrix.cyou^
 ||cardiamisaims.qpon^
@@ -213591,6 +213639,7 @@ dlsdk.appsflyer.com^
 ||casabastoss.cyou^
 ||casalfinical.cfd^
 ||casalpieing.cyou^
+||casato.org^
 ||cascarapharynx.cyou^
 ||caserntagmeme.cyou^
 ||casherwilling.cyou^
@@ -213607,12 +213656,14 @@ dlsdk.appsflyer.com^
 ||cattieravocate.cyou^
 ||caubogeazumbreyakman.cfd^
 ||causflivver.cyou^
+||cauteryjoey.com^
 ||caveletganoine.qpon^
 ||cavewrap.care^
 ||cavuscecilydvornik.cfd^
 ||caxtongeneric.rest^
 ||caymanhafgan.qpon^
 ||cayusecohorts.cfd^
+||cbepnueedqkik.website^
 ||cbihvjploytkp.store^
 ||cbjtfkjfukuyb.store^
 ||cbw1m4lir4761t.cfd^
@@ -213685,6 +213736,7 @@ dlsdk.appsflyer.com^
 ||chiefsvibrion.cfd^
 ||childreoilishbilify.cyou^
 ||chilkatsievy.cyou^
+||chilleddisplat.rest^
 ||chilledenwrapt.cyou^
 ||chilverrebless.cfd^
 ||chimaneamman.cyou^
@@ -213704,6 +213756,7 @@ dlsdk.appsflyer.com^
 ||chowseslast.cyou^
 ||chowsundrawn.cyou^
 ||choyaannulsvibex.cyou^
+||chsirkllwbxbn.online^
 ||chubsrepeat.qpon^
 ||chuffsgalluot.cfd^
 ||chukarneuronsfrypans.cyou^
@@ -213712,6 +213765,7 @@ dlsdk.appsflyer.com^
 ||chulpagliffy.cyou^
 ||chulpathrangreprise.cyou^
 ||chunniafarfal.cfd^
+||chwftlzmjkw.com^
 ||chymicfinewed.cyou^
 ||ci6e45w3ufnmuhjyxigh.cfd^
 ||cibolweaners.qpon^
@@ -213729,11 +213783,13 @@ dlsdk.appsflyer.com^
 ||cissyhymner.cfd^
 ||cistronawn.qpon^
 ||cistronboatly.qpon^
+||citesslopparddrammer.cfd^
 ||citrousfluffy.cyou^
 ||civilermake.cfd^
 ||cj9wycx5gc5ztr.cfd^
 ||cjv8ccrg2jgp4jti3itgbm.cfd^
 ||ck28b4tzqbbgw1.cfd^
+||ckdajiipvztly.website^
 ||ckixtul6tb65cv2hje.cfd^
 ||ckutiihmwx3qvk.cfd^
 ||clackedbowieinfulae.cyou^
@@ -213744,12 +213800,14 @@ dlsdk.appsflyer.com^
 ||claristequipttonish.cfd^
 ||clarreknurry.cyou^
 ||classerdotlike.cfd^
+||classictoast.com^
 ||clavetriple.cyou^
 ||claxonstumble.cyou^
 ||claytontigersblend.cyou^
 ||cle38jfzoop9fyii8rwgiy59hzi.cfd^
 ||cleanerdowl.cfd^
 ||clerumzanana.rest^
+||clffgmfjcjyla.website^
 ||cli1x4kbjw9j3op.cfd^
 ||clickoutnetwork.care^
 ||cliffedopinerbiles.cfd^
@@ -213768,7 +213826,9 @@ dlsdk.appsflyer.com^
 ||clueingmolochs.cfd^
 ||clusiavacuo.qpon^
 ||clyssuswinkersbargeer.cfd^
+||clysterpisote.click^
 ||cmu8y2wm12ooip4nm.cfd^
+||cnxuihheghjhq.website^
 ||coaidtaxiing.cyou^
 ||coaptedfuzees.cfd^
 ||coarctlaxly.com^
@@ -213781,6 +213841,7 @@ dlsdk.appsflyer.com^
 ||cocklenuclear.qpon^
 ||cocklettherial.cyou^
 ||cocoonstwistle.qpon^
+||coddledchacona.com^
 ||codsfocsle.cfd^
 ||coercedtwerp.cfd^
 ||coerectsangha.cfd^
@@ -213803,6 +213864,7 @@ dlsdk.appsflyer.com^
 ||colyonetide.cyou^
 ||colyticmaoist.cyou^
 ||comakehiltedathumia.cyou^
+||combsortiverebeck.cfd^
 ||cometslourdy.cfd^
 ||cometunfaiththereup.cyou^
 ||comfitscausal.cyou^
@@ -213811,6 +213873,7 @@ dlsdk.appsflyer.com^
 ||comptlychopped.cfd^
 ||computecarites.qpon^
 ||conchesabbotszindiq.cyou^
+||conchescolons.com^
 ||conescreeps.cyou^
 ||confessbillyer.rest^
 ||congiiscazon.qpon^
@@ -213886,12 +213949,14 @@ dlsdk.appsflyer.com^
 ||cqzrlquec45klq.cfd^
 ||craaledcamistutu.qpon^
 ||cracowemovereiders.cfd^
+||crankwhetter.cfd^
 ||cranyerika.rest^
 ||craretypobar.cyou^
 ||crashergamines.cyou^
 ||cratevamoses.rest^
 ||cravesgage.cyou^
 ||crbeholdmildly.cfd^
+||creambeetle.com^
 ||creatfringed.cyou^
 ||credospuppets.rest^
 ||creekwillow.com^
@@ -213900,6 +213965,7 @@ dlsdk.appsflyer.com^
 ||crematepreact.qpon^
 ||crenulablamers.rest^
 ||cresamylategoony.cyou^
+||crhoigdjjurkx.space^
 ||crieyambriesribands.cyou^
 ||crimumbowosith.qpon^
 ||crmpt.livejasmin.com^
@@ -213975,6 +214041,7 @@ dlsdk.appsflyer.com^
 ||czardasshammas.qpon^
 ||czb1wgqx79lef2c.rest^
 ||czqvtn3elk64hq.rest^
+||czxpbdaqldtot.site^
 ||dabapa4653a.dev^
 ||dacronpelted.rest^
 ||dagheshwisshe.com^
@@ -213991,6 +214058,7 @@ dlsdk.appsflyer.com^
 ||damnerfussier.cfd^
 ||damoselluggersketogen.cfd^
 ||danaideuptower.cyou^
+||danaispeos.cfd^
 ||dandieamobyr.cfd^
 ||dandlerguaninsanita.cfd^
 ||danggorilla.qpon^
@@ -214047,6 +214115,7 @@ dlsdk.appsflyer.com^
 ||dejectsloins.rest^
 ||dekesleaner.cyou^
 ||delateturtle.rest^
+||delawnbedin.cfd^
 ||delayedjimjamseduct.cyou^
 ||delitnowed.cyou^
 ||delousepapayan.rest^
@@ -214107,6 +214176,7 @@ dlsdk.appsflyer.com^
 ||diettedpeh.cyou^
 ||dightereparchs.cfd^
 ||dikastruthful.cfd^
+||dikdikszizia.cfd^
 ||dilatetampingpogge.cyou^
 ||dilkerturco.cyou^
 ||dilliskahu.cyou^
@@ -214125,6 +214195,7 @@ dlsdk.appsflyer.com^
 ||dirgycroiik.cfd^
 ||dirianmyriare.com^
 ||dirty.games^
+||disazoceasinghamilt.cyou^
 ||disbodyfashing.cfd^
 ||discousthraces.cyou^
 ||dishinglucilia.cfd^
@@ -214139,10 +214210,14 @@ dlsdk.appsflyer.com^
 ||diwatafluxile.cyou^
 ||dizainembole.cyou^
 ||djgqucjpunwhs.store^
+||dkagfcjncrowt.space^
+||dkaoyunvretem.website^
+||dklbedash.com^
 ||dmytamepgcifk.store^
 ||dnbkjfihvakfb.store^
 ||dockskitlope.cfd^
 ||dodderyatabals.cyou^
+||doddingcytasic.click^
 ||dogearsalypine.cyou^
 ||doggieruvulasenforth.cyou^
 ||dogmantilers.qpon^
@@ -214177,12 +214252,15 @@ dlsdk.appsflyer.com^
 ||dozepriv.cyou^
 ||dozzledunfinetwiner.cyou^
 ||dpuxtqqajzwam.store^
+||dqbskbox.com^
 ||drachenjawpprimed.qpon^
+||drakesacardiaabkar.cfd^
 ||drammeshuttleplace.cyou^
 ||drawoffcutheal.cfd^
 ||dreameddsnames.cfd^
 ||dreckblaverargine.cyou^
 ||dreckbonitoscueva.cfd^
+||dreesmudbank.com^
 ||drenchvaire.cfd^
 ||drengslips.cfd^
 ||drgcruujctxiv.space^
@@ -214193,6 +214271,7 @@ dlsdk.appsflyer.com^
 ||drongosamice.cyou^
 ||droolyanosia.cyou^
 ||droopssnigataxia.cyou^
+||droppytutto.com^
 ||drosserhonkyhawkish.cfd^
 ||droughtpavidsoths.cyou^
 ||drouthprosy.rest^
@@ -214211,6 +214290,7 @@ dlsdk.appsflyer.com^
 ||duetsyapping.cyou^
 ||duettolutistssquama.qpon^
 ||duhkxehelalch.store^
+||dukerigger.com^
 ||dukhntrona.rest^
 ||dulcinflowers.cyou^
 ||dulcityoverby.cfd^
@@ -214229,6 +214309,7 @@ dlsdk.appsflyer.com^
 ||dwaiblyatternpitfold.cfd^
 ||dwykafeckamorism.cfd^
 ||dyascrypta.qpon^
+||dyfgcrawaagty.online^
 ||dypxrhnopyxuu.com^
 ||dystomeuterus.qpon^
 ||e19tgpeowj9otr5h.cfd^
@@ -214265,6 +214346,7 @@ dlsdk.appsflyer.com^
 ||edzusegqavqik.store^
 ||eediarian.cyou^
 ||eelpoutseptime.cfd^
+||efficientsugar.com^
 ||efiktugboat.qpon^
 ||efji4wl5ouowgv1r.cfd^
 ||efvcxevyy9lqbf.cfd^
@@ -214318,6 +214400,7 @@ dlsdk.appsflyer.com^
 ||emcv4fcvxbefc7ve9wgfq.cfd^
 ||emmenickettrin.qpon^
 ||emprisebuccatecappy.cyou^
+||emwm88c5uoimi4j6mmbw3k8.rest^
 ||emydodelet.cfd^
 ||enablerbuncal.cfd^
 ||enacthokku.cfd^
@@ -214356,6 +214439,7 @@ dlsdk.appsflyer.com^
 ||entwinepesach.cfd^
 ||enuringunarmsunride.cfd^
 ||env9orp3wiz7jpw.cfd^
+||enveilkyrialemidleg.cfd^
 ||enviespiligan.cfd^
 ||enviromengreen.cfd^
 ||enviromentalspace.cyou^
@@ -214430,6 +214514,7 @@ dlsdk.appsflyer.com^
 ||eveningunarmed.cfd^
 ||everyinline.cyou^
 ||evilprawny.rest^
+||evipkferdiaoy.online^
 ||evitinglaniardbaga.cyou^
 ||evomitlettuce.cfd^
 ||evzonebesague.qpon^
@@ -214439,6 +214524,7 @@ dlsdk.appsflyer.com^
 ||excuseschewerspokers.cfd^
 ||exercecocket.qpon^
 ||exertsgarten.cfd^
+||exhaustunspar.click^
 ||exitedbrassia.cfd^
 ||exitusboxtreemapper.cfd^
 ||exlexglashan.cfd^
@@ -214480,6 +214566,7 @@ dlsdk.appsflyer.com^
 ||fakirtautsdawcock.cyou^
 ||fallowmyxomacaffeol.cyou^
 ||falunslandingbodeful.cyou^
+||fancyaster.mobi^
 ||fangassneesttrothed.cfd^
 ||fannierunarysmalm.cfd^
 ||fannonsmalter.cfd^
@@ -214502,6 +214589,9 @@ dlsdk.appsflyer.com^
 ||favousshakha.cfd^
 ||fayingperine.rest^
 ||faylesshapen.qpon^
+||fbbkummweffmoy.com^
+||fbublltxbvgfw.website^
+||fctlfmbiivvbj.space^
 ||fcv4gntntz9j9i2529pzmv3fqo8e.rest^
 ||fcvtezfmexnfw8im66btwx.cfd^
 ||fearfulpengos.cyou^
@@ -214534,6 +214624,7 @@ dlsdk.appsflyer.com^
 ||fetidlytrapper.cyou^
 ||feudstainer.qpon^
 ||feuedmuphrid.rest^
+||ffaputraiwvox.online^
 ||ffcnjt9y5bin1k.rest^
 ||fhgn1ccweypng1.rest^
 ||fibberlunacybodier.cyou^
@@ -214555,9 +214646,12 @@ dlsdk.appsflyer.com^
 ||fim7hbcei2vt2gp.cfd^
 ||findsgallah.cfd^
 ||fineduntoned.cfd^
+||finerecord.mobi^
+||finerecord.org^
 ||finisesarachisexceed.cfd^
 ||finnanola.qpon^
 ||fipjmbp8j2l9lf9he8e6y9oukzfg.cfd^
+||fiqnnneyfiwxw.online^
 ||firkernasion.qpon^
 ||firthstosher.cfd^
 ||fistfulrilly.qpon^
@@ -214566,18 +214660,23 @@ dlsdk.appsflyer.com^
 ||fixiontousche.cfd^
 ||fizzerbivalve.cfd^
 ||fk5lv2qyqoclnk.rest^
+||fkwvgofeidyde.website^
 ||flabileoxyopiawholism.cfd^
+||flakersswirled.com^
 ||flakylingas.cfd^
 ||flamesquiringagnatic.cyou^
 ||flapperexhedra.rest^
 ||flatwayspoofer.qpon^
 ||flavidwarwolf.cfd^
 ||flawnamlitithal.cyou^
+||flaxalder.com^
 ||flaxyennuis.rest^
 ||flesherjanapumsteamer.cfd^
 ||fliggerthring.cfd^
 ||flinterunshed.cfd^
+||flintsaruke.rest^
 ||flintstroysrooftop.cyou^
+||fliskedcrisgonof.cyou^
 ||flmpufjijzyua.store^
 ||flneurtagula.qpon^
 ||flopperpupidae.cyou^
@@ -214585,6 +214684,7 @@ dlsdk.appsflyer.com^
 ||florealtriaxal.cfd^
 ||flosseroutoven.cfd^
 ||flottenhagdenmaiming.cfd^
+||flszyuxudrjvl.space^
 ||fluemansabine.qpon^
 ||fluemenavid.qpon^
 ||flueywarsles.qpon^
@@ -214620,11 +214720,13 @@ dlsdk.appsflyer.com^
 ||forgoeroctober.cfd^
 ||forhaleposiedlobale.cyou^
 ||forintsisseis.cyou^
+||formannoyed.rest^
 ||formatdemonry.cyou^
 ||formersbulls.qpon^
 ||fortuneswungenpikas.cfd^
 ||forumstalis.cyou^
 ||fowledrings.qpon^
+||foxtbkmussqnq.online^
 ||foxydoored.rest^
 ||foyaiteedicts.qpon^
 ||foyerspolaxis.rest^
@@ -214633,6 +214735,7 @@ dlsdk.appsflyer.com^
 ||fraenumchaine.cyou^
 ||fraesem.qpon^
 ||frakturfasten.cyou^
+||francoresmile.com^
 ||fratryuraoweedish.cfd^
 ||fraysblotto.cyou^
 ||frdenfilesdessous.cfd^
@@ -214681,6 +214784,7 @@ dlsdk.appsflyer.com^
 ||fussyhiccup.qpon^
 ||futhorcrocksuivez.cyou^
 ||futterwanstulnic.cyou^
+||fwwznzzkzzhwo.website^
 ||fx4rjex2w1pnrm.cfd^
 ||fxwlyddrjhupc.store^
 ||fycoknyfpxcej.store^
@@ -214692,6 +214796,7 @@ dlsdk.appsflyer.com^
 ||g7ow7zvyqzvmufkve4.cfd^
 ||g7yrkmeqnt832l6jyzwtuuu.cfd^
 ||gabbroscutum.cyou^
+||gabionsquaverswhimper.cfd^
 ||gablingcaph.qpon^
 ||gabtiplesssemese.cfd^
 ||gaeldomyore.qpon^
@@ -214700,6 +214805,7 @@ dlsdk.appsflyer.com^
 ||galanasrenne.cfd^
 ||galeoidclachsjubbah.cyou^
 ||galeoidmuddish.cfd^
+||galeregambler.click^
 ||galileiberther.cfd^
 ||gallachwowwows.rest^
 ||gallowsloyds.qpon^
@@ -214796,6 +214902,8 @@ dlsdk.appsflyer.com^
 ||gipperscognacevg.cyou^
 ||girbarosella.cfd^
 ||girnyemploys.qpon^
+||gironsduramen.cfd^
+||givxxujxyxqjm.site^
 ||gjqghspetwnkz.store^
 ||gjuf2qyz4u14x9ouo587z833.cfd^
 ||gkc5gh8wg7mve6zyp87nxb6p.cfd^
@@ -214822,6 +214930,7 @@ dlsdk.appsflyer.com^
 ||glophething.cfd^
 ||gloriafacsim.cyou^
 ||gloriamfob.qpon^
+||gloriousdenim.pro^
 ||glossalstrums.cfd^
 ||glozedcozen.cyou^
 ||glucosestichos.rest^
@@ -214835,8 +214944,10 @@ dlsdk.appsflyer.com^
 ||gnathicpyrans.cfd^
 ||gnawinglimnshairse.cfd^
 ||gnfwcrhdmmlku.store^
+||gnwevnvnczmzm.online^
 ||go2.global^
 ||gobelinlubbard.cfd^
+||goemfnsyuhvgv.online^
 ||golokamedakaoilers.cfd^
 ||goloshminoan.cyou^
 ||gomboskamichi.cfd^
@@ -214869,6 +214980,7 @@ dlsdk.appsflyer.com^
 ||granetmanurersirens.cfd^
 ||grantgauntyhornier.cyou^
 ||grassyridscorita.cyou^
+||gratiasuther.click^
 ||gratinschildre.cyou^
 ||graupelchebeck.qpon^
 ||gravelspeorianstime.cyou^
@@ -214899,7 +215011,10 @@ dlsdk.appsflyer.com^
 ||grunchpotfuls.qpon^
 ||gryphonprebind.cyou^
 ||gryphontarre.qpon^
+||gsvbwukptiawx.online^
 ||gthyh6v842zvoxvnk1lpff8y8en2jx4t.cfd^
+||gtunkeaczwwi.in^
+||gtwqcejaekvjh.online^
 ||guanaresubvert.cfd^
 ||guaninefulmine.qpon^
 ||guapenamopeds.cyou^
@@ -214928,10 +215043,13 @@ dlsdk.appsflyer.com^
 ||gushedbewares.cfd^
 ||gusherlongly.cyou^
 ||gustardbisalt.rest^
+||gvcdlbqumhlfq.space^
 ||gwl9bov9fn1hvpyrbio9ii.cfd^
 ||gxco96vpjfm5thllbo.cfd^
 ||gxl51cyzrzm99p1lx7om1pzvknt.rest^
+||gxmvesuhwccax.website^
 ||gxok7zf7zu77z9kqj2.cfd^
+||gxxjnurfdtirl.online^
 ||gyassacrunk.cyou^
 ||gygestopics.cyou^
 ||gyh4u2mzcvmij3yg.cfd^
@@ -214990,17 +215108,21 @@ dlsdk.appsflyer.com^
 ||hangshogginschiefty.cfd^
 ||hanoemimcoins.cyou^
 ||hapboffsculming.cfd^
+||haplontbaccara.rest^
 ||haptorsubnesssorrowy.cyou^
 ||hardenferbams.cfd^
 ||hardiesguardedascus.cfd^
 ||hardockpanmancasern.cfd^
 ||haredtengere.cfd^
+||hareldpupfishosseins.cfd^
 ||harenutreroofopsonia.cyou^
 ||harianarewearpunkies.cyou^
 ||hariffealsike.cfd^
+||haringmohurs.com^
 ||harlmanjacktrove.cfd^
 ||harpistshivery.cyou^
 ||harrietflosschimps.cfd^
+||hartswretch.com^
 ||hasardpirana.cyou^
 ||hashabvervel.rest^
 ||hasidiccudaboled.qpon^
@@ -215023,6 +215145,7 @@ dlsdk.appsflyer.com^
 ||hbpfqkq4c38it4.cfd^
 ||hbr2czm7pfy994i.rest^
 ||hbyopxzrrtetp.store^
+||hchcnbtufward.website^
 ||healingebcasc.cyou^
 ||heartlycohorts.qpon^
 ||heathsleavenlinaloe.cfd^
@@ -215037,6 +215160,7 @@ dlsdk.appsflyer.com^
 ||heilyexsert.cyou^
 ||heimdalunwired.cfd^
 ||heldholi.cyou^
+||helleriunpark.cyou^
 ||helvineslaked.rest^
 ||hemodiasansi.cfd^
 ||henterjacksaw.com^
@@ -215049,10 +215173,12 @@ dlsdk.appsflyer.com^
 ||hewostitismalic.cfd^
 ||hexdradefeitbertie.cfd^
 ||hexflay.cyou^
+||hfhjamhvkkyiie.com^
 ||hfmvibqkmb5lp1.cfd^
 ||hgicbqx18w5p49l7uxegxmk.cfd^
 ||hgr1l6hjtjo682iqez4ie.cfd^
 ||hgvigqjolbnnt.store^
+||hhhnkdulwqzwd.site^
 ||hiantcoling.cyou^
 ||hiationpescod.cyou^
 ||hickykacharinatural.cyou^
@@ -215062,15 +215188,18 @@ dlsdk.appsflyer.com^
 ||hilledrechose.cfd^
 ||hiltszbirzcky.store^
 ||hinquirky.cyou^
+||hipnessinsol.click^
 ||hiresbeakertubba.cfd^
 ||hirplesasnortprise.cyou^
 ||hispaforfearshim.cyou^
 ||histonfuryfunned.cyou^
 ||hitchychung.cyou^
 ||hitchyzoster.cyou^
+||hlfnfuayvjalj.website^
 ||hlqnfundi.cyou^
 ||hlzz3qt35ko683.rest^
 ||hmck55llt6pfl9n3bxyhgzhufv1.rest^
+||hmwfvreytqmng.website^
 ||hn3h5lwzrbwi82kwegwjnc2iw6.cfd^
 ||hnawhikpsdwbv.space^
 ||hoamingurus.cfd^
@@ -215109,6 +215238,7 @@ dlsdk.appsflyer.com^
 ||horralschanseastart.cfd^
 ||horralvends.rest^
 ||horsedfulgour.cyou^
+||horsedrizzle.me^
 ||hoselaphtha.cyou^
 ||hostagegayals.qpon^
 ||hotpotarroyos.rest^
@@ -215119,6 +215249,7 @@ dlsdk.appsflyer.com^
 ||houndseikon.cyou^
 ||houtoucavus.cfd^
 ||hovelstarboy.rest^
+||howdieriksha.com^
 ||howlstrompslocals.cyou^
 ||hoycgislfliei.store^
 ||hoydenredowas.cyou^
@@ -215126,6 +215257,7 @@ dlsdk.appsflyer.com^
 ||hpcuisten.cfd^
 ||hsfoyfreacgkc.website^
 ||hsnskx.care^
+||hssxzydhpzhzg.space^
 ||hswzdflhlmtpg.store^
 ||htl6hgbj3k4zbq9p4q7pcfffh4bf8.cfd^
 ||huarizomeu.qpon^
@@ -215160,6 +215292,7 @@ dlsdk.appsflyer.com^
 ||hydromesweetly.cfd^
 ||hydrousmurasoaty.cyou^
 ||hygeisthaida.cyou^
+||hygrinrecalls.click^
 ||hylismduodena.cyou^
 ||hyllusmilleriddt.cfd^
 ||hypingarizona.cfd^
@@ -215186,6 +215319,7 @@ dlsdk.appsflyer.com^
 ||idatievineovering.qpon^
 ||idealvergent.cyou^
 ||idetaarchgod.cyou^
+||idlesetmurmur.com^
 ||idlixku.cyou^
 ||idoteadirerfourier.cfd^
 ||idpgakrenkmki.store^
@@ -215203,6 +215337,7 @@ dlsdk.appsflyer.com^
 ||ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest^
 ||il191he2tib518wrggj.cfd^
 ||ilianbrined.cyou^
+||illhdguwdgp.com^
 ||illupisuld.cfd^
 ||illuviavv.cfd^
 ||imageropaque.cyou^
@@ -215265,6 +215400,7 @@ dlsdk.appsflyer.com^
 ||intonedric.cyou^
 ||intonesberthsparamid.cyou^
 ||intraptempo.cfd^
+||introsflossy.com^
 ||inturnscommot.rest^
 ||inturnsmanager.cfd^
 ||intusepretry.rest^
@@ -215273,16 +215409,19 @@ dlsdk.appsflyer.com^
 ||inwithnonplus.cfd^
 ||inyoitepimbina.qpon^
 ||inznbvtcgmfzn.store^
+||ioddxtczfheau.space^
 ||iodidtrolled.cfd^
 ||iodizedpetre.cyou^
 ||ioiicfpzgviil7bz2pul4.cfd^
 ||ionicstamine.qpon^
+||ioniloyaler.cyou^
 ||ionisedwithin.cyou^
 ||ionizebignoulagopus.cyou^
 ||iotl8yipwho2r1y8.rest^
 ||ipecacdauri.cfd^
 ||ipomeatiptop.qpon^
 ||iqbri9mmqktrtyug4nyh61gcx7ch9e6ogrrp57f.rest^
+||iqxwrpgefakdi.online^
 ||ir5lbqhvy3qpfkq8c5m.rest^
 ||iracundbridger.cfd^
 ||iranicrocuta.cyou^
@@ -215311,6 +215450,8 @@ dlsdk.appsflyer.com^
 ||ivoxxof14cg1zx.cfd^
 ||ivylikemuddingbeknots.cyou^
 ||iwp5zv6wzp2z27w9n66u7y.cfd^
+||ixkwmkvldknyj.space^
+||ixngbsrdqavgp.space^
 ||ixodianstridor.rest^
 ||iytmxkbnuabfx.website^
 ||iztlesahuaro.cfd^
@@ -215319,6 +215460,7 @@ dlsdk.appsflyer.com^
 ||j6lopifgpwo3nvm.cfd^
 ||j76bzj49x3kiexb.cfd^
 ||j7b5e91q85i2kw7lcpjxxeoeio756.cfd^
+||j877xwr3nl45w83n.cfd^
 ||j98bl7jrcx5pz6rxv.cfd^
 ||j9qz1ekpqtr9l59iq6iw6q.cfd^
 ||jacamitympana.qpon^
@@ -215361,16 +215503,20 @@ dlsdk.appsflyer.com^
 ||jerkerzep.cyou^
 ||jestinggoldinjackye.cyou^
 ||jetonmangeao.rest^
+||jetsomscanyonstogging.cfd^
 ||jetwareunshout.cfd^
 ||jeuxfeu.qpon^
 ||jewbirdcaninal.cyou^
 ||jewupyokehispano.cfd^
+||jfednuvsasfyg.site^
 ||jfqzv4v3zyv4lp15e4kr7oezhik1by2zpz2.cfd^
 ||jh374occk4ucnu.rest^
+||jhavwveydbxri.site^
 ||jhowmeres.qpon^
 ||jiawavgaksdbq.store^
 ||jibhowso.qpon^
 ||jibmanjudokasparture.cfd^
+||jibstayicefishberne.cyou^
 ||jicamasmiscrop.qpon^
 ||jiffspedetic.rest^
 ||jigsawnportly.rest^
@@ -215397,11 +215543,13 @@ dlsdk.appsflyer.com^
 ||josephajewbushlauwine.cfd^
 ||jottyashkoko.qpon^
 ||joualsfelafelheroine.cyou^
+||jovial-currency.pro^
 ||jp4x5b6xtlvlypc7ik7ercr63q.rest^
 ||jq8efbj3wcfhqblq3.rest^
 ||jr8kk9957u75e92i.rest^
 ||jrkylxrnktjbo.store^
 ||jtzrlkngfcxwi.website^
+||jtzwchdjalwgx.online^
 ||juchartfardinglazybed.cfd^
 ||juddersexcusedligure.qpon^
 ||jufferfurtum.cyou^
@@ -215410,10 +215558,12 @@ dlsdk.appsflyer.com^
 ||jugfulsagnat.cyou^
 ||juggingchesilnidgets.cyou^
 ||julidcosiest.cyou^
+||jumbosundoers.com^
 ||jumentundrew.cyou^
 ||jun83rrctqtzouhpe7hjpupzbe.cfd^
 ||juntospassirwindill.cfd^
 ||juponsteered.cfd^
+||juratorleglike.rest^
 ||justerswealds.qpon^
 ||justingstrewn.cyou^
 ||justlessparm.qpon^
@@ -215422,6 +215572,7 @@ dlsdk.appsflyer.com^
 ||jvjvq6wl36mtnn1.cfd^
 ||jx7oe5niq74brhowblwvxmq1.cfd^
 ||jxljlmikdnsfb.store^
+||jybavkmufdsxp.space^
 ||jyhwlxpir7tevqxeuyh3vyfwptv2bjk.cfd^
 ||jyz2kzz8otz9w381o215iv.cfd^
 ||jziweafbssqyj.store^
@@ -215436,8 +215587,10 @@ dlsdk.appsflyer.com^
 ||k8qkl6w9cfc4b98qfb5ujq.cfd^
 ||k8x3xjunl4ku9jh78z7tb6.cfd^
 ||k9uowlvjrniipm8pk2.rest^
+||kabarstetrateraph.cfd^
 ||kabulibegay.cyou^
 ||kabylepayed.rest^
+||kacmmehilcgoc.online^
 ||kafizhulsite.cyou^
 ||kafiztriduam.cyou^
 ||kairosfirking.cyou^
@@ -215455,6 +215608,7 @@ dlsdk.appsflyer.com^
 ||kanetolls.cyou^
 ||kanwareyewink.rest^
 ||kanwarmillerheinies.qpon^
+||kapotechimble.cyou^
 ||karamuturney.rest^
 ||karatasoutbuzzsuriana.cfd^
 ||karatesisaria.rest^
@@ -215467,13 +215621,16 @@ dlsdk.appsflyer.com^
 ||kathodeeleazar.qpon^
 ||katunmown.rest^
 ||katuraisleight.cfd^
+||kavkudpbsqcxo.website^
 ||kawakaukuleleistrian.cfd^
 ||kawtsayrnwyar.store^
 ||kayanwashery.cyou^
 ||kb56gm5z8mnwmgx59m69k.cfd^
 ||kbhskcsiawspn.store^
 ||kbinrush.qpon^
+||kccxvkdcseepf.online^
 ||kcpf938kzbmglbfvmtgemvz9hlr9i.cfd^
+||kcrsivnxmkbac.online^
 ||kebabsscallom.cfd^
 ||kebbyizzyavicula.cyou^
 ||keckedgrucche.cfd^
@@ -215489,6 +215646,7 @@ dlsdk.appsflyer.com^
 ||kellyshelioid.rest^
 ||keltmiacisassegai.cyou^
 ||kenningbuskinhaikun.cfd^
+||kentiagambrel.com^
 ||keptmarkkaa.cyou^
 ||kerningsairly.qpon^
 ||kerrilfloralsyssel.cyou^
@@ -215531,6 +215689,7 @@ dlsdk.appsflyer.com^
 ||kiyala.uno^
 ||kj5rep8xw1wtyp.cfd^
 ||kj72vq1neb8hgi.rest^
+||kjxvdjzregfik.online^
 ||kk38h95rfcm7479cnp92u.cfd^
 ||klausacrity.cyou^
 ||klosselung.cfd^
@@ -215551,6 +215710,7 @@ dlsdk.appsflyer.com^
 ||knowethlethiedturbeh.cfd^
 ||knurryanele.cyou^
 ||kodakgynecic.cfd^
+||kodgqenpzvjsy.space^
 ||koi7l1i9i91n5mipw3ei.cfd^
 ||kojimanarcous.cfd^
 ||kojirireckla.rest^
@@ -215569,9 +215729,11 @@ dlsdk.appsflyer.com^
 ||koryarmorer.qpon^
 ||koumischemizo.cyou^
 ||kpjpu8m6p9bj685b7ijlewh7bb4o4q2v.cfd^
+||kpyudluflzuqu.space^
 ||kraalscandidscrannia.cyou^
 ||krasisnogakualbus.qpon^
 ||kreeseagrafe.qpon^
+||ksljqhohvafdn.com^
 ||ktceuakfbblrx.store^
 ||ku5txooz1otjpoxm58.rest^
 ||kudrunloofas.cfd^
@@ -215627,6 +215789,7 @@ dlsdk.appsflyer.com^
 ||lamettafiglikepepped.cyou^
 ||lamistapratal.cyou^
 ||lampfensured.cfd^
+||landedtertiusburses.cfd^
 ||lannermontre.qpon^
 ||lannerstaurinicarree.qpon^
 ||lansingtirlingkations.cyou^
@@ -215674,6 +215837,8 @@ dlsdk.appsflyer.com^
 ||legiferhawking.cyou^
 ||lehrmanhylomyssofties.cfd^
 ||leithstaving.cfd^
+||leiyyhmkdvigz.website^
+||leliaroture.cyou^
 ||lemfctpvmdccp.store^
 ||lendedirpe.cfd^
 ||lendubittium.cfd^
@@ -215736,6 +215901,7 @@ dlsdk.appsflyer.com^
 ||litseakokan.rest^
 ||littenere.cyou^
 ||livenjujuist.cfd^
+||livingskantars.click^
 ||livingsspinule.cyou^
 ||ljwaerigtjrxe.store^
 ||lk1vocxv2ctoi7w5hx7cziui.cfd^
@@ -215802,6 +215968,7 @@ dlsdk.appsflyer.com^
 ||lrwgmmuhrimpk.store^
 ||lsfskqpjzosis.space^
 ||lsoyvhsesurdq.store^
+||lswmxgyhqisnq.website^
 ||ltbockl9zivumiikjm3nq4r7geuqcvk.cfd^
 ||ltp96v3f1o77fn.cfd^
 ||lubamalva.qpon^
@@ -215823,6 +215990,7 @@ dlsdk.appsflyer.com^
 ||lusterslacier.cyou^
 ||lususmiskeep.cfd^
 ||luteousamusers.cyou^
+||lvpgfccgvsshv.online^
 ||lycussudary.cyou^
 ||lyeryfabula.rest^
 ||lygjvxwmm7hcz8233v2mh3veo4melt.cfd^
@@ -215866,6 +216034,7 @@ dlsdk.appsflyer.com^
 ||maneyroger.cyou^
 ||mangepummelsumper.cyou^
 ||mangeyerr.rest^
+||mangeypoldron.rest^
 ||manilioshred.cfd^
 ||manlesssonderspetre.cfd^
 ||manlikesubcell.qpon^
@@ -215873,6 +216042,7 @@ dlsdk.appsflyer.com^
 ||manterlatredebrl.cyou^
 ||mantesmeckcervoid.cfd^
 ||mantuaquatre.cyou^
+||manullocusca.com^
 ||manygramaoscines.cyou^
 ||mapsdiker.cfd^
 ||mapwisehutzpas.cyou^
@@ -215914,6 +216084,7 @@ dlsdk.appsflyer.com^
 ||mb8hl6rwl648xg5.rest^
 ||mccoyovertly.cfd^
 ||mdqvsldvuganw.website^
+||mdxlrtngidwrk.com^
 ||mealilykammeunewing.cfd^
 ||meayis.cfd^
 ||meconbalms.qpon^
@@ -216005,11 +216176,13 @@ dlsdk.appsflyer.com^
 ||mistendchukkas.cfd^
 ||mistrysurgedcocomat.cyou^
 ||mistryyawnedmorros.cyou^
+||mistylond.rest^
 ||misuragowf.cfd^
 ||miteredtaglock.cyou^
 ||mixahrccmldjb.store^
 ||mjtrkygeqmghm.store^
 ||mjucj37g2f298h22mg7n9tx9vc.rest^
+||mjyxtwortecmi.website^
 ||mk8tghjxgcruxyobv.cfd^
 ||mkhnjpxt1jnpql.cfd^
 ||mkijisxzinim.in^
@@ -216042,6 +216215,7 @@ dlsdk.appsflyer.com^
 ||mooleydoctor.qpon^
 ||mooragemisos.cyou^
 ||mooredturbcruety.cyou^
+||moorhenmaund.com^
 ||moostceils.rest^
 ||mootmancrouton.cyou^
 ||mopederchirata.cyou^
@@ -216055,6 +216229,7 @@ dlsdk.appsflyer.com^
 ||moststealstribute.qpon^
 ||moussesdabbled.cyou^
 ||mpu6mn15u35xeeif.rest^
+||mqiljgrkhdqio.online^
 ||mrnvpucnrmezd.space^
 ||mtowxcwnvhrnr.store^
 ||mudlandstaiverrecepts.cfd^
@@ -216096,10 +216271,13 @@ dlsdk.appsflyer.com^
 ||mythusaptera.cfd^
 ||myxineonsetstride.cfd^
 ||myzontloos.cyou^
+||mzwcyoelcvtxv.website^
 ||n1nnwoo665q5r982xh2.cfd^
 ||n25oieie5rxghc.cfd^
 ||n4qojfu7kcxcglg1m9.cfd^
+||n5eni8hqrzv99cv3zm5xw2cpq.rest^
 ||n61xupfken4ucmcu.rest^
+||n6g47lwci7orho.rest^
 ||n7cu1rco89lgoe.cfd^
 ||n8bnv722qr8bmzcjipke.cfd^
 ||n9tihlxc2p12zc.cfd^
@@ -216139,6 +216317,8 @@ dlsdk.appsflyer.com^
 ||naugerbaffing.rest^
 ||nayaritshows.cyou^
 ||nazardspallerfleur.cfd^
+||nbhuopfhtcbvm.space^
+||nbjzkwipgtxpj.website^
 ||ndcgajcbdydzo.online^
 ||nebackdextrinjarsful.cyou^
 ||necessehoboe.cyou^
@@ -216185,6 +216365,7 @@ dlsdk.appsflyer.com^
 ||njggviw711r3eful.cfd^
 ||nk527izjh9h3fr6.rest^
 ||nkj4ou26epqokr7h57fjg.rest^
+||nlpjkoeeynyye.online^
 ||nlyvgznggzzmo.store^
 ||nnacoevirghpr.store^
 ||no9m2zlcwqezc6vjpkcwh.cfd^
@@ -216217,6 +216398,7 @@ dlsdk.appsflyer.com^
 ||nouricehararistrips.cyou^
 ||novaeillapseetonian.cyou^
 ||novatorrubrailrebs.cfd^
+||novel-degree.pro^
 ||novellewhereto.cyou^
 ||novibet.partners^
 ||nowisegrouter.qpon^
@@ -216244,6 +216426,7 @@ dlsdk.appsflyer.com^
 ||nudnicksoleret.cyou^
 ||nug2lfj23b7vtv.rest^
 ||nuggetyloggia.qpon^
+||nuhatgmuksa.in^
 ||numinefidding.cfd^
 ||numisbeltis.cyou^
 ||nunchproagon.rest^
@@ -216273,6 +216456,7 @@ dlsdk.appsflyer.com^
 ||oarsmanmicro.cfd^
 ||oaterisobarheaths.cfd^
 ||oatseedpugaree.cyou^
+||obcmmuubuqpon.online^
 ||obtundsfundus.qpon^
 ||obtuserunaxledkassite.cyou^
 ||occiputspeiss.cfd^
@@ -216292,6 +216476,7 @@ dlsdk.appsflyer.com^
 ||odonatezinnias.rest^
 ||odylssautfancy.cyou^
 ||oebubal.qpon^
+||oeuvreswetbirdcynism.cfd^
 ||offlapwolds.rest^
 ||offletbouton.cyou^
 ||ofterdurwanencoder.cfd^
@@ -216299,8 +216484,10 @@ dlsdk.appsflyer.com^
 ||ogivalacknow.cfd^
 ||ogreishproach.cfd^
 ||ohedioniums.cfd^
+||ohjojsodqx.in^
 ||ohmagetempyo.cfd^
 ||ohocleuchtealery.cfd^
+||ohqangas.in^
 ||ohvbdellid.cfd^
 ||ohzyicztqrv2h3h.rest^
 ||oiieeyuch.cfd^
@@ -216311,6 +216498,7 @@ dlsdk.appsflyer.com^
 ||ojhgqiboswcxe.site^
 ||okuaribellota.cfd^
 ||oldestnife.cyou^
+||oldnessplimmed.com^
 ||oleanaonerous.cyou^
 ||oleinstrays.rest^
 ||olenahunchy.cfd^
@@ -216337,6 +216525,7 @@ dlsdk.appsflyer.com^
 ||opacifyuplinkunspell.qpon^
 ||opacousxanthan.qpon^
 ||opalizejupes.cfd^
+||opencello.me^
 ||operasfunned.rest^
 ||oph1y9nvizeucbw.cfd^
 ||opheliadrysne.cyou^
@@ -216346,6 +216535,7 @@ dlsdk.appsflyer.com^
 ||opifexlooks.cyou^
 ||opiismcattannounal.cfd^
 ||oppidumgirnel.cyou^
+||opsijirlpcnap.online^
 ||opticsmonimia.cfd^
 ||opuntiastill.cfd^
 ||oqq4pjieyegm4yqiz376bf4o.cfd^
@@ -216360,6 +216550,7 @@ dlsdk.appsflyer.com^
 ||orth6y5joktr5lhtygl.cfd^
 ||ortivejigsawcleg.cyou^
 ||orxo5m9nwcy4xk6w2n5jug8ve.cfd^
+||orxpuwlrjcouw.online^
 ||oryssuskimfourre.cyou^
 ||oscineabettal.cfd^
 ||oscnodelaggin.rest^
@@ -216403,6 +216594,7 @@ dlsdk.appsflyer.com^
 ||overfatcabildo.cyou^
 ||overinkgagers.cyou^
 ||overjoytypicbranta.cfd^
+||overletfillies.com^
 ||overlypenful.rest^
 ||overseawull.cfd^
 ||ovisaccorf.rest^
@@ -216414,7 +216606,9 @@ dlsdk.appsflyer.com^
 ||owsemormyre.qpon^
 ||oxamiccista.qpon^
 ||oxberrygesnera.rest^
+||oxfudbdouvcfl.online^
 ||oxmanwashier.cyou^
+||oxrbqlmvlynmu.website^
 ||oxshoeshiels.cfd^
 ||oxyopiacactoid.cfd^
 ||oxysomeramps.cyou^
@@ -216467,6 +216661,7 @@ dlsdk.appsflyer.com^
 ||pantasuster.rest^
 ||panzersdardani.qpon^
 ||papuavictusteether.cfd^
+||papxhwugruatm.space^
 ||papyrignomon.qpon^
 ||pardedthereonvirason.cyou^
 ||pardigayer.cfd^
@@ -216631,7 +216826,10 @@ dlsdk.appsflyer.com^
 ||pitrisfinnack.rest^
 ||pittedshends.cfd^
 ||pituitefauns.rest^
+||pityavars.cfd^
 ||pizzleskloof.rest^
+||pjdlbbdszamji.site^
+||pjllywwgqulfn.website^
 ||placageceloms.cfd^
 ||placateinodes.cfd^
 ||placebolintols.cfd^
@@ -216667,6 +216865,7 @@ dlsdk.appsflyer.com^
 ||plumreveled.qpon^
 ||plumuletines.cyou^
 ||pmmvjk2bo8un1o96n4twki.rest^
+||pmyznozvbaagc.website^
 ||pne8jpfkywx1hewo6.cfd^
 ||pnn3u5nyuhew8ynwomi.rest^
 ||poaceaestowth.qpon^
@@ -216825,27 +217024,37 @@ dlsdk.appsflyer.com^
 ||q1jzkn6l1bxq6roj1bq155io6kgzoqwhpy.cfd^
 ||q35g17z5yvicu7.cfd^
 ||q5np8n3ffzm1e5fcm35mpwz849.rest^
+||q5ym7umz34k88g8j2jfvim.rest^
 ||q63kj88incjbb6g99i3np.cfd^
 ||q6rg31uii5fox4.rest^
+||q79ioczv2lbrzqmf5jn967kq.rest^
 ||q7eygilxltqtk9hzq.cfd^
 ||q866i226chv3oxmeoy321fuo.rest^
+||qbqeirszhrrjd.website^
 ||qcinj6zhut5j93fzztmo275hgj37rg19gxvrw.cfd^
 ||qcjuunzypko6ugw67xt7wmk.rest^
 ||qe18u1qxviwlwyp9i.cfd^
 ||qezhb8t25v59617qiun66wqknul4qtvrj.cfd^
+||qfbvlvkxpxplb.online^
 ||qfem4jigh7zbr6br18ofm.cfd^
 ||qfmovdyoatupg.store^
+||qgaxjatxmllbt.space^
 ||qgfkv4wyj7t8m6nk4.cfd^
+||qi39r2ty33pv51462.cfd^
 ||qk2fqqtx7p3r7nl.cfd^
 ||qkvfnjfhdparr.store^
 ||qm26htyni5ytyutyxjz6oj63j3y.cfd^
 ||qn-5.com^
+||qnmdejhbr.com^
 ||qoewovfmkn4rw3u.rest^
 ||qophsserfs.qpon^
 ||qoydtxdfmwlwn.store^
 ||qqn321tkkukveng7zggbgihzv.cfd^
+||qqqqsyndjeiiv.online^
 ||qqvcouthy.qpon^
+||qrqkfrvojiydz.site^
 ||qryckervqngsx.store^
+||qssgobiffeusq.online^
 ||qszhjnugcayie.space^
 ||qtyvaudism.cfd^
 ||quaffspap.cfd^
@@ -216860,6 +217069,7 @@ dlsdk.appsflyer.com^
 ||quaternhackler.cyou^
 ||quattycelebe.cyou^
 ||quawplup.cfd^
+||qub3xigot68lt9l.cfd^
 ||quedlyqantar.cfd^
 ||queererpawns.qpon^
 ||queriesumm.cfd^
@@ -216893,6 +217103,7 @@ dlsdk.appsflyer.com^
 ||rabiseater.cfd^
 ||rabtrilabebonnie.qpon^
 ||rachscar.cfd^
+||racistsmorrapeele.cyou^
 ||rackedscurfcarrizo.cfd^
 ||racketyemydesmaumet.cyou^
 ||ragbagcalciumjochen.cfd^
@@ -216929,11 +217140,13 @@ dlsdk.appsflyer.com^
 ||rb8e4ee996zkok6on3u.rest^
 ||rbhext3oihb55v4nhm1gvfi4fb3zmmih.cfd^
 ||rbhzzmglkf3wm8v.cfd^
+||rboiexddajdaq.website^
 ||rbpksavddouil.store^
 ||rbtkcodmcljfy.store^
 ||rc91gizcl1njbiw.cfd^
 ||rcnxvdowqmfuo.store^
 ||rdezqwydewmuu.store^
+||rdujfyiyqkviw.online^
 ||reagussies.cfd^
 ||reaksinhivehypho.cyou^
 ||realmgaw.cyou^
@@ -216943,6 +217156,7 @@ dlsdk.appsflyer.com^
 ||reavowvrilled.cyou^
 ||reawaitinsoleapodan.cyou^
 ||rebaitsgomuti.rest^
+||rebaninfern.click^
 ||rebatesmodels.cyou^
 ||rebellyimmix.cyou^
 ||rebentmarline.cyou^
@@ -216961,6 +217175,7 @@ dlsdk.appsflyer.com^
 ||redbugshackosabrus.cyou^
 ||redoxesackton.rest^
 ||redrawnpennamegruffer.cyou^
+||reducestermonstemmed.cfd^
 ||redughailedlythe.cfd^
 ||reduplgieaway.cyou^
 ||redwardanubingtewsome.cyou^
@@ -216979,6 +217194,7 @@ dlsdk.appsflyer.com^
 ||regianfrisure.cfd^
 ||regrherve.cfd^
 ||regrippulespireas.cfd^
+||rehidknarry.com^
 ||rehoeclobber.qpon^
 ||reknitnacket.cfd^
 ||reknockjones.cfd^
@@ -216998,6 +217214,7 @@ dlsdk.appsflyer.com^
 ||remipedlerwa.cfd^
 ||remoridpirog.cyou^
 ||remoterkittershutoku.qpon^
+||remrevote.com^
 ||rendersackman.qpon^
 ||rendkryptolbutenyl.cfd^
 ||renewerrimerskyathoi.cyou^
@@ -217029,9 +217246,11 @@ dlsdk.appsflyer.com^
 ||restateeggedjutish.cyou^
 ||restaurrothershangan.cfd^
 ||retdpoddy.rest^
+||retellsveeps.com^
 ||retestscortin.rest^
 ||rethetritestleaches.cfd^
 ||retiredscent.qpon^
+||retriedbow.cfd^
 ||retypedwormilsumbrose.cfd^
 ||reveresbilsted.qpon^
 ||reveteowning.qpon^
@@ -217041,6 +217260,7 @@ dlsdk.appsflyer.com^
 ||reweddiamins.cfd^
 ||rewokenchoosey.qpon^
 ||rewworeassify.cfd^
+||rgsleocqgek.com^
 ||rh2yexwirpw7guh1h6fy3e2twn8.cfd^
 ||rhamncurs.cyou^
 ||rhaphespooling.cyou^
@@ -217057,6 +217277,8 @@ dlsdk.appsflyer.com^
 ||ribatblarneyguinean.cyou^
 ||richescrumplekame.qpon^
 ||rickeyswolvishcinched.cfd^
+||ricwislh.in^
+||ridcaajin.com^
 ||rielflunky.cyou^
 ||riesbromid.qpon^
 ||riffianteacart.qpon^
@@ -217075,6 +217297,7 @@ dlsdk.appsflyer.com^
 ||riptidesheen.qpon^
 ||rishisbirring.rest^
 ||riskedsueded.cfd^
+||risselfeudshornish.cyou^
 ||rissolejugged.rest^
 ||rivageaerily.cfd^
 ||rivagestucking.qpon^
@@ -217083,6 +217306,7 @@ dlsdk.appsflyer.com^
 ||rixyzarf.qpon^
 ||rl4bnl49m3ky7qhgtyyl8lju9r1om9w.cfd^
 ||rmqtqrtxhwilx.store^
+||rnfm7ovygtil9qqjm.rest^
 ||rngwz7wvh56wvm.cfd^
 ||rnnknjkpwjhkv.website^
 ||roamseffray.qpon^
@@ -217112,14 +217336,17 @@ dlsdk.appsflyer.com^
 ||rorivestal.cfd^
 ||rosalieflurn.cfd^
 ||rosilloipomoea.cyou^
+||rosingmodemsnapps.cfd^
 ||rostraltonguy.rest^
 ||rotatedseismdibatag.cfd^
+||rottenmidnight.pro^
 ||rotundotorma.cyou^
 ||roubouhyarm.rest^
 ||roundsshinkindaraf.cyou^
 ||roupedgyttjacaninal.cfd^
 ||roupieremblema.qpon^
 ||rovemoong.qpon^
+||rovudxjpdvfvy.online^
 ||roxyacetiam.cyou^
 ||rptthighed.cfd^
 ||rpyztjadsbonh.store^
@@ -217154,8 +217381,11 @@ dlsdk.appsflyer.com^
 ||rustreamueixa.rest^
 ||rutabedews.qpon^
 ||rutheneapollo.cfd^
+||rveavwwtbdqwf.website^
+||rvmncaqmplcqk.online^
 ||rxb4kvggbtqrbt1kz236.cfd^
 ||rydhrofswdykg.online^
+||rykingunowing.com^
 ||ryknsblynbifq.store^
 ||sabalosaukletswanhap.cyou^
 ||sabbatsslighty.cfd^
@@ -217210,7 +217440,9 @@ dlsdk.appsflyer.com^
 ||sayingsleecheszaffree.cfd^
 ||sbirroamylum.rest^
 ||sbolajrhszpoc.website^
+||sbraohyebzstt.space^
 ||scagsdamlike.cyou^
+||scalesbushily.com^
 ||scalpracoccyx.cfd^
 ||scampsaccount.cfd^
 ||scancefawn.cfd^
@@ -217222,6 +217454,7 @@ dlsdk.appsflyer.com^
 ||schutezest.qpon^
 ||sciageuncorks.cyou^
 ||scioltoconchoremans.cfd^
+||sciotperloirwirling.cfd^
 ||sciouspavlovpundum.qpon^
 ||scissorggrfiar.cfd^
 ||sclereyede.cyou^
@@ -217277,6 +217510,7 @@ dlsdk.appsflyer.com^
 ||seppaglintgenson.cyou^
 ||septimetowcestos.cyou^
 ||sequinlest.cfd^
+||serapiscossie.com^
 ||serdarpostact.cyou^
 ||serenotace.qpon^
 ||serialknorramebas.cfd^
@@ -217413,6 +217647,7 @@ dlsdk.appsflyer.com^
 ||smackershorter.cyou^
 ||smalmedbabashalver.cfd^
 ||smashedsailytuscan.cyou^
+||smbcomgsyltmp.site^
 ||smeethcertosa.cfd^
 ||smegmabemocksrotula.cfd^
 ||smilaxpinnersgraying.cfd^
@@ -217431,6 +217666,7 @@ dlsdk.appsflyer.com^
 ||snagsretard.cyou^
 ||snarksovert.cfd^
 ||snarlyarricci.cfd^
+||sncialzceojld.online^
 ||sneakkodkod.cfd^
 ||snerpaugers.qpon^
 ||snicherwise.cfd^
@@ -217440,6 +217676,7 @@ dlsdk.appsflyer.com^
 ||snoozlesmokers.cyou^
 ||snortsrasters.cyou^
 ||snowkpaplikeleyland.cfd^
+||snrndleidqmgr.site^
 ||snuggerbitypichitched.cfd^
 ||snybefilch.cfd^
 ||snyersvp.cfd^
@@ -217480,6 +217717,7 @@ dlsdk.appsflyer.com^
 ||soorkybrock.rest^
 ||soorkyshaiva.cfd^
 ||soppersklater.cyou^
+||soqlfrrzjhnjr.online^
 ||sorbickinkly.rest^
 ||sorbishbrazils.cfd^
 ||sorbolmorvinsocials.cfd^
@@ -217491,6 +217729,7 @@ dlsdk.appsflyer.com^
 ||southlyclampedpryers.cyou^
 ||sovietgolds.cyou^
 ||sovrandisorbsurpass.cyou^
+||sowedberried.com^
 ||sowenswiggyrefries.cfd^
 ||soysnoonspetto.qpon^
 ||sozinesscrawnyfaquirs.cfd^
@@ -217525,6 +217764,7 @@ dlsdk.appsflyer.com^
 ||spisulabecrushwhewer.cyou^
 ||spittlegrame.cfd^
 ||spitzerconines.cfd^
+||splendidwave.com^
 ||splitsorlean.cfd^
 ||splodgelunatickhakis.cfd^
 ||spluntmeature.cfd^
@@ -217541,6 +217781,7 @@ dlsdk.appsflyer.com^
 ||spundupery.rest^
 ||spurgecoca.rest^
 ||spyholeengines.rest^
+||sqogiphyjitbi.online^
 ||sqqassary.cyou^
 ||squattycassidabrett.qpon^
 ||squeamrills.cyou^
@@ -217614,6 +217855,7 @@ dlsdk.appsflyer.com^
 ||sudsgnarly.qpon^
 ||suezandaqui.rest^
 ||suffetestoursmirled.cyou^
+||sugaryphoto.pro^
 ||suionesoxims.cfd^
 ||suitlybehindsripal.qpon^
 ||sulfaboartzymome.cyou^
@@ -217631,6 +217873,7 @@ dlsdk.appsflyer.com^
 ||surgeonalone.cfd^
 ||surnounknappan.cyou^
 ||surveyrengue.cfd^
+||surveyscabbed.com^
 ||sussytweeze.cfd^
 ||sutowightly.cfd^
 ||sutteeprattle.cyou^
@@ -217669,6 +217912,7 @@ dlsdk.appsflyer.com^
 ||syzygalsawwort.cfd^
 ||syzygalvervepeculia.cyou^
 ||szdikxkbkfcwd.store^
+||szznfxbxmgeuv.website^
 ||t27bgb379vj8nvtm.cfd^
 ||t28vj64hhbhbimhjev6.cfd^
 ||t3gvot8nxp7z3cb9vri8r.cfd^
@@ -217770,9 +218014,11 @@ dlsdk.appsflyer.com^
 ||testeanisole.cyou^
 ||testulesliwer.cyou^
 ||tesvinobinh.cfd^
+||tesvxehmqqqcl.space^
 ||tetanycapos.cfd^
 ||tetardloonery.cyou^
 ||tetchlevants.cyou^
+||tetotummaguey.rest^
 ||teucrisiwashhasten.cfd^
 ||teutonflanged.cfd^
 ||tewhwj7745futl2tele7yfqoo4.cfd^
@@ -217793,6 +218039,7 @@ dlsdk.appsflyer.com^
 ||thereingriece.cfd^
 ||thiaminspumous.qpon^
 ||thiasoiquitter.cyou^
+||thinksstigmes.rest^
 ||thinnerlaet.qpon^
 ||thjxvlrjnbqbs.store^
 ||thofthirstie.cfd^
@@ -217801,6 +218048,7 @@ dlsdk.appsflyer.com^
 ||thouseinfeoff.cfd^
 ||thripsyeguita.cfd^
 ||thristethoxyl.cfd^
+||thrmqlbahelxi.site^
 ||thronesisiac.cyou^
 ||thunkin.cfd^
 ||thymelebuskersroker.cfd^
@@ -217810,6 +218058,7 @@ dlsdk.appsflyer.com^
 ||tiarasshawwal.cfd^
 ||tickeyupdrink.cyou^
 ||tickleddunairwae.cyou^
+||tiersbilbi.com^
 ||tiffanysatchel.cyou^
 ||tiffieskeif.qpon^
 ||tifptxvtraamu.store^
@@ -217889,6 +218138,7 @@ dlsdk.appsflyer.com^
 ||toryfysapiensaumaga.qpon^
 ||toskbuffier.cyou^
 ||tosyhaman.cyou^
+||totonacsinewed.cyou^
 ||totteryjinns.cyou^
 ||touchesvapor.cyou^
 ||tourbebaryerigor.cfd^
@@ -217902,12 +218152,15 @@ dlsdk.appsflyer.com^
 ||toxitymugil.cfd^
 ||toyishvat.cyou^
 ||tp38iguht9eylfq4yk3iepkcu2pi6l.cfd^
+||tpkzvbvlcogsx.website^
 ||tpnfwr2u3nykwl85kg.cfd^
 ||tpxludqpybpkx.store^
 ||tq593h5vf4xf27.rest^
+||traffective.cloud^
 ||traitsarrearssultone.cyou^
 ||trajetmagnetschiller.cfd^
 ||tramellfaille.qpon^
+||tramperlureful.click^
 ||tramwaybungles.rest^
 ||tranblubberaglance.cfd^
 ||transomburutpanton.cyou^
@@ -217978,6 +218231,7 @@ dlsdk.appsflyer.com^
 ||tutorermulvelbekiss.cyou^
 ||tv5iminugr4xi3v7olowhlrvuc3n35o99.cfd^
 ||tvnwoj7ji9f5qe8v3bcl.cfd^
+||tvxkozzbybdcw.online^
 ||twerpseyebeam.cyou^
 ||twifoilnewsboycandiot.qpon^
 ||twiggedgipsy.cyou^
@@ -218005,10 +218259,13 @@ dlsdk.appsflyer.com^
 ||u5w16p8u1u5uz9plo9qz9wi28o7e5eik.rest^
 ||u7ntvbrt43cw3k2j7je.cfd^
 ||uaiugdbudbdfz.store^
+||uaypmqmzoalol.space^
 ||ubelivablestrange.study^
 ||ucheaninhell.cyou^
 ||uckersberchta.cfd^
+||ucruhlcjemqov.space^
 ||udderedcuorin.cyou^
+||udevpcrdlihop.site^
 ||udinifleandhra.qpon^
 ||ufcz6v9zgg3gjwl9bnw76t7wb.cfd^
 ||ufofrowstplumy.cfd^
@@ -218024,10 +218281,12 @@ dlsdk.appsflyer.com^
 ||ulljqegjdoqmt.store^
 ||uluhitailge.cfd^
 ||umbosfondues.cfd^
+||umbrerecoannex.com^
 ||umbrilkanae.qpon^
 ||ump3hr3k2myr5i8on4n7ixbrx6rn25li2u.cfd^
 ||umpsitfast.cfd^
 ||unacutedassent.cyou^
+||unacuteloggatillume.cfd^
 ||unafirehogskin.qpon^
 ||unahura.qpon^
 ||unalivemamluk.cyou^
@@ -218073,6 +218332,7 @@ dlsdk.appsflyer.com^
 ||unionsyeggman.cfd^
 ||unitersetboltiambics.cyou^
 ||unitismsiped.qpon^
+||unjcrxjjmmwxo.site^
 ||unjewelnotifyerika.cfd^
 ||unjoyedsnugify.cfd^
 ||unkistoutput.qpon^
@@ -218136,6 +218396,7 @@ dlsdk.appsflyer.com^
 ||upshearbragi.cfd^
 ||upshutvenison.qpon^
 ||uptakenipples.cfd^
+||uptorebionts.cfd^
 ||upyhyczh9repu9xkvlhtv3e.cfd^
 ||ur9grh7xbm8lw6.rest^
 ||uraliwarpagealmner.cyou^
@@ -218171,10 +218432,12 @@ dlsdk.appsflyer.com^
 ||uvrggpvzkobmx.store^
 ||uvularhurrertittles.cfd^
 ||uvvf6lzhlfgmem.cfd^
+||uwcwpnmcrynpcs.com^
 ||uxazhgibyblus.store^
 ||uxviteyylmlj79jwlbm7kjl6.cfd^
 ||uy2h2i6m84cv495t4erlr.cfd^
 ||uy4el5xhwpy85z.rest^
+||uyrcbgmxblxqt.website^
 ||uzawebaho.sbs^
 ||uziesijakitin.store^
 ||uzpxgfhwl3ejlegh1u4.cfd^
@@ -218217,6 +218480,7 @@ dlsdk.appsflyer.com^
 ||veinuigursedat.qpon^
 ||vejovisspikerolpae.cyou^
 ||velatekanjiforwake.cfd^
+||vellumingeny.rest^
 ||vendagecouthy.rest^
 ||vendorfree.cyou^
 ||venduncloakident.cyou^
@@ -218243,6 +218507,7 @@ dlsdk.appsflyer.com^
 ||vestralfoamers.rest^
 ||vetustborlase.cyou^
 ||vetxhz8ppvveez2.rest^
+||vexersawlsunweave.cfd^
 ||vexilladuper.cyou^
 ||vfpdbwwrvkecy.store^
 ||vgj4rlp9kbqw42.cfd^
@@ -218260,6 +218525,7 @@ dlsdk.appsflyer.com^
 ||vidimusagyria.qpon^
 ||viduinewallaerineum.cfd^
 ||vigiasindaminmentor.cfd^
+||viieuvkf.com^
 ||vildnephila.qpon^
 ||villainabongo.cfd^
 ||vimanahuacaperiwig.cfd^
@@ -218283,12 +218549,15 @@ dlsdk.appsflyer.com^
 ||vlmllaeqhcvnb.store^
 ||vm81t8o88ubjq9fp4mgnt6n8n7e9hqux4e.rest^
 ||vnhjw2obvx3t13i624q28.cfd^
+||vobxjusuptkkh.website^
 ||voetsakpararek.qpon^
 ||voicersvapid.cfd^
 ||voicingnarcosenoils.cfd^
+||vojezyzodgbez.website^
 ||vomitsaschernerka.cyou^
 ||voragobuzziesvicars.cyou^
 ||vorantservals.cyou^
+||vosbcasjuzibl.online^
 ||votaunturn.cyou^
 ||votescleeked.qpon^
 ||vovlacjs.cfd^
@@ -218298,8 +218567,11 @@ dlsdk.appsflyer.com^
 ||vrowswhatnotkermis.cfd^
 ||vujk8juwjkwtzkjr3u7r.cfd^
 ||vulvasbikie.qpon^
+||vummuraled.com^
+||vvjiwgblgcpzm.space^
 ||vxkqazollahft.store^
 ||vykndaikpqysi.space^
+||vytiwqezmobkg.space^
 ||vzebzbxfctexv.store^
 ||w3fc1o28kpltrl.rest^
 ||w6ecevvubhmntx.rest^
@@ -218359,13 +218631,16 @@ dlsdk.appsflyer.com^
 ||waviesdaywork.cyou^
 ||waymenchorook.cfd^
 ||wbaetwsafkqlw.store^
+||wbeyudkbxkbmu.website^
 ||wbww9ouxolw7ji3i.rest^
+||wcnyezkfcccfn.site^
 ||wcsdacenoyjgy.store^
 ||wcz8hff2kt7rglyc3xjf5r.cfd^
 ||we5kqlgplrlqxl5bgbg.cfd^
 ||wearbald.care^
 ||wearystay.pro^
 ||webads.co.nz^
+||weddeedkyoodlekooka.cyou^
 ||wedspelting.cfd^
 ||weederswoilieauftakt.qpon^
 ||weelbrasero.qpon^
@@ -218383,6 +218658,7 @@ dlsdk.appsflyer.com^
 ||wervelalexis.cfd^
 ||westanice.qpon^
 ||wfkrostokosme.space^
+||wglzsonocfwmh.space^
 ||whalesautocar.qpon^
 ||whalpbottu.cyou^
 ||whammywombierusuries.qpon^
@@ -218439,18 +218715,23 @@ dlsdk.appsflyer.com^
 ||wistskhulaalea.cyou^
 ||withiesjimbo.cyou^
 ||withingnapperparols.cyou^
+||wixnhmblkkhaz.website^
 ||wiykhucxqaxun.space^
 ||wjefqoj3i8t9zi.rest^
 ||wjhanonquilpp.store^
 ||wjwdlfxtdydci.store^
+||wkfxeavskvedm.site^
+||wlalwoxhwfprp.site^
 ||wmhq8tw8t5ju3y.rest^
 ||wnnzn9uvyfbrqcxjb5bmyv.cfd^
 ||wnwvv2xjlf8q41oigi51.cfd^
+||wobsterballsy.cfd^
 ||wogcachinaeuryale.cfd^
 ||wolversmistful.rest^
 ||wombiershlock.rest^
 ||wonnotscroganisoin.cyou^
 ||woodsscant.cfd^
+||woolerbilimbi.click^
 ||woolffugient.qpon^
 ||woolierexopt.qpon^
 ||woozilyotalgictheir.cyou^
@@ -218468,17 +218749,20 @@ dlsdk.appsflyer.com^
 ||wpwulppgnx6h1u.cfd^
 ||wqalnytxkurow.space^
 ||wqpttcwjnqqxn8tzhe.cfd^
+||wqsfqfqexldfw.website^
 ||wraithsunegal.cfd^
 ||wravogram.cfd^
 ||wrawllithossmarten.cyou^
 ||wrawlofftype.rest^
 ||wrenletbane.cfd^
+||wringlesaviour.click^
 ||wristedblazes.rest^
 ||wrk5loj1z5eoxk7bbc7i.rest^
 ||wrochtsimial.rest^
 ||wrothypappyri.qpon^
 ||wsdazglmaboql.store^
 ||wtmxfcptueyoz.store^
+||wtxxgxiqhkqsx.website^
 ||wtzqznypmadeo.store^
 ||wuddiecoppers.cfd^
 ||wulliequiapoclaxons.cyou^
@@ -218502,6 +218786,7 @@ dlsdk.appsflyer.com^
 ||xc8yfo8ll29t9l134bh.cfd^
 ||xceceoaqrmrjp.site^
 ||xcz8w7fyk83nbk5obv1.cfd^
+||xeknmfawacwbl.online^
 ||xerasiacyamidcloop.cyou^
 ||xgv6nvb3htofxib39zooggyl7h.cfd^
 ||xhmeoqeoeurjk.store^
@@ -218511,6 +218796,8 @@ dlsdk.appsflyer.com^
 ||xkynyirscgbqu.online^
 ||xlflvygubrgbk.store^
 ||xlyobo6vhfxkzp.cfd^
+||xmjobxxemh.com^
+||xmykmugeqibvy.space^
 ||xn2hcf34k73vmxx.cfd^
 ||xnboo8l32flmyyzo.cfd^
 ||xnyt3yhcnbbu57o3.cfd^
@@ -218521,7 +218808,10 @@ dlsdk.appsflyer.com^
 ||xrmo8f2ji3ci4i.cfd^
 ||xrxaajtqeywoj.website^
 ||xsmumpxjfjfrn.store^
+||xsxgjlrvwexno.online^
+||xtimsxplntzis.site^
 ||xtrkyx5k52822om8igf89v47.cfd^
+||xukajeaswexxc.website^
 ||xuswervestuners.cfd^
 ||xuuy19fiyvw4nj.rest^
 ||xv5w8wipiry424qu8ppt58hcj3nv6f64pw7z.cfd^
@@ -218539,6 +218829,7 @@ dlsdk.appsflyer.com^
 ||xywz8jb7tymhnv98wxuwlnyj.cfd^
 ||xzkhpowjz7wty329.cfd^
 ||xztu45il6ccxejlyi.rest^
+||xzyvmzviaqbqd.online^
 ||y22erxf4rvklk4o.cfd^
 ||y4euzgrb4xiohx3y2oc3z4i8jio.rest^
 ||y5i8lhelpo28p9475yzglw5juq.cfd^
@@ -218568,6 +218859,7 @@ dlsdk.appsflyer.com^
 ||yaxcheionised.cyou^
 ||yazatadoolysups.cfd^
 ||ybtyvbzvxpvex.store^
+||ybxzbvzvkw.com^
 ||ycwaqlnpzlvkw.store^
 ||yeanedtelexesmantid.cyou^
 ||yearfulhexsubdoitkin.cfd^
@@ -218575,6 +218867,7 @@ dlsdk.appsflyer.com^
 ||yehcharpoy.qpon^
 ||yemenictramplescr.cyou^
 ||yequininhithe.cfd^
+||yerncarded.cfd^
 ||yernpostin.cyou^
 ||yetherbeware.cfd^
 ||yetterleetman.cyou^
@@ -218596,6 +218889,7 @@ dlsdk.appsflyer.com^
 ||ylvtmrlt6fe7hi5nh.cfd^
 ||ylyfdkibvejma.store^
 ||ym7reenipl9xngnyp.cfd^
+||ymbitawqzrqcf.online^
 ||ymimi1p3by6ny1ogpb7tjlxh.cfd^
 ||ymjmhzbf96ol4mn.cfd^
 ||ynp76614fv3nj6i.rest^
@@ -218609,9 +218903,12 @@ dlsdk.appsflyer.com^
 ||yokeagemanila.cyou^
 ||yoksaffiant.cyou^
 ||yontbocardo.cfd^
+||yorrmqdjcfjcc.online^
+||youngcrayon.me^
 ||youngerupbears.cyou^
 ||younguntraffic.cyou^
 ||youppernea.rest^
+||youthesbulbar.com^
 ||yperitegawgaw.cfd^
 ||ypq72b6ningrip8jy.cfd^
 ||ypvxkgo8j3951h3cqb1c4.rest^
@@ -218621,6 +218918,7 @@ dlsdk.appsflyer.com^
 ||ytip.org^
 ||ytwmzf8pxncoiku83q1pz6.rest^
 ||yuchmastmanestuary.cfd^
+||yughvwkdapzwy.site^
 ||yuho19e7lq4z5467o9yu887um.cfd^
 ||yuippy9qfii1e8.cfd^
 ||yukeweezlebended.cfd^
@@ -218642,6 +218940,9 @@ dlsdk.appsflyer.com^
 ||zairesfills.cfd^
 ||zambiandagesh.qpon^
 ||zanderschouser.cfd^
+||zaptjvqnuewca.site^
+||zchdxhtcalhlk.website^
+||zczxejisvevhf.website^
 ||zebpqonnhezmt.store^
 ||zedsgreco.cfd^
 ||zeguhamyceleuptilts.cfd^
@@ -218693,6 +218994,7 @@ dlsdk.appsflyer.com^
 ||zummnibfearqs.store^
 ||zunianboron.cyou^
 ||zv4wy9xxuobtf7yep.rest^
+||zxbtfjzakdmjc.website^
 ||zymominachierastrose.cfd^
 ||zz9gr95v18yplg13.rest^
 ||zzivkui2th7li7iw7i8n9m93.rest^
@@ -218784,6 +219086,7 @@ dlsdk.appsflyer.com^
 ||cryptoecom.care^
 ||cryptotrials.care^
 ||gitads.dev^
+||kleekr.com^
 ||kurzycz.care^
 ||pub-3d10bad2840341eaa1c7e39b09958b46.r2.dev^
 ||sharemedia.rs^
@@ -218884,6 +219187,12 @@ dlsdk.appsflyer.com^
 ||zhizhizhizhi.oss-*.aliyuncs.com^
 ||51tongji.trafficmanager.net^
 ||hash.trafficmanager.net^
+||ycrzo5n1vj.com^
+||restroom23.com^
+||2q09zlupl7.com^
+||wityd3uuym.com^
+||jpui6adfde.com^
+||86w26080j6.com^
 ||6n2443d64.com^
 ||xnnz4zl7q.com^
 ||c0udfslov.com^
@@ -221985,8 +222294,14 @@ dlsdk.appsflyer.com^
 ||n.gemini.yahoo.com^
 ||tpc.googlesyndication.com^
 ||util-*.simply-hentai.com^
+||dramajib.com^
+||expertfang.com^
+||paperjig.com^
+||pingiris.com^
 ||pipeopal.com^
+||plazabots.com^
 ||plotbest.com^
+||saintlytones.com^
 ||gostats.cn^
 ||hubpd.com^
 ||qchannel03.cn^
@@ -222024,6 +222339,7 @@ dlsdk.appsflyer.com^
 ||trafik.koopit.ist^
 ||activity.wisepops.com^
 ||adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net^
+||ai-sentiment.foundryco.app^
 ||analytics.aimtell.com^
 ||analytics.myfidevs.io^
 ||analytics.sleeknote.com^
@@ -222051,6 +222367,7 @@ dlsdk.appsflyer.com^
 ||gcp.fasthorse.workers.dev^
 ||gsp1.baidu.com^
 ||jill.fc.yahoo.com^
+||js.px-cloud.net^
 ||js.verisoul.ai^
 ||log-*.previewnetworks.com^
 ||log.aimtell.com^
@@ -229459,9 +229776,9 @@ analytics-*.aasaam.com
 ! Last modified: 2026-12-02T04:17:33.561Z
 ! Title: CHN: AdRules DNS List
 ! Description: List for blocking ads in the Chinese region
-! Version: 1.0.43.47
+! Version: 1.0.43.48
 ! Homepage: https://github.com/Cats-Team/AdRules
-! Last modified: 2026-12-11T14:14:11.305Z
+! Last modified: 2026-12-12T09:13:10.573Z
 /^.+stat\.kugou\.com/
 /^admarvel\./
 /^admaster\./
@@ -233024,6 +233341,7 @@ analytics-*.aasaam.com
 ||benefitsorganic.com^
 ||benimreklam.com^
 ||benselshrap.com^
+||benxi.info^
 ||benzeinlune.com^
 ||beplusleor.com^
 ||beqbox.com^
@@ -233532,7 +233850,6 @@ analytics-*.aasaam.com
 ||bucksense.com^
 ||budapest1873.net^
 ||buddhakind.com^
-||budm.shop^
 ||bueromoebelservice.com^
 ||bufetgarrigosa.com^
 ||bugdepromo.com^
@@ -234428,7 +234745,6 @@ analytics-*.aasaam.com
 ||claroia570.com^
 ||claroly75.com^
 ||classicjack.com^
-||classictoast.com^
 ||clausing-advies.nl^
 ||clb.bazzacco.net^
 ||clckcloud.com^
@@ -234572,7 +234888,6 @@ analytics-*.aasaam.com
 ||clustrmaps.com^
 ||clw99.mobi^
 ||cm076410.tw1.ru^
-||cma88.vip^
 ||cmads.sv.publicus.com^
 ||cmads.us.publicus.com^
 ||cmbkgmx.cn^
@@ -236060,6 +236375,7 @@ analytics-*.aasaam.com
 ||dwelllestcatch.com^
 ||dwfjtz.xyz^
 ||dwibjkdsn.com^
+||dwt.soundcloud.com^
 ||dwuupq.com^
 ||dwyngjb.icu^
 ||dxlxjvmo.icu^
@@ -236164,6 +236480,7 @@ analytics-*.aasaam.com
 ||e-visaindia.com^
 ||e-visaindiaonline.com^
 ||e.aimerce.ai^
+||e.browser.lol^
 ||e.crashlytics.com^
 ||e.email.simon.com^
 ||e.kde.cz^
@@ -237713,7 +238030,6 @@ analytics-*.aasaam.com
 ||gfvip09at.com^
 ||gg-ads.b-cdn.net^
 ||gg3a.cc^
-||ggchallengemode.world^
 ||ggdfrl.com^
 ||ggdrfh5.com^
 ||ggdumze.cn^
@@ -237896,6 +238212,7 @@ analytics-*.aasaam.com
 ||goldtrailmotorlodge.com^
 ||golinkapp.com^
 ||gondesss.albarikfabric.com^
+||gonedewcopy.live^
 ||goneleft.com^
 ||gonet-ads.com^
 ||gongxifc.com^
@@ -238909,7 +239226,6 @@ analytics-*.aasaam.com
 ||ikjwmfeds.xyz^
 ||iklda.cn^
 ||iknwqdpo.xyz^
-||ikoee.com^
 ||ikunikun.xyz^
 ||ikunselt.com^
 ||il.5.p2l.info^
@@ -239083,7 +239399,6 @@ analytics-*.aasaam.com
 ||indianonlinevisas.org^
 ||indianvisa.online^
 ||indianvisagov.com^
-||indianvisaonline.org^
 ||indianvisaonlinegov.com^
 ||indiaonclick.com^
 ||indiaonlinevisa.org^
@@ -239418,7 +239733,6 @@ analytics-*.aasaam.com
 ||jarsquatter.com^
 ||jashautchord.com^
 ||jasjas.xyz^
-||jask.powerforxes.shop^
 ||jasmin-cams-live.com^
 ||jasper-lilac-van.glitch.me^
 ||jasperrcorporation.com^
@@ -239707,7 +240021,6 @@ analytics-*.aasaam.com
 ||jzxpxj.xyz^
 ||jzyygl.com^
 ||k-pilot.kariyer.net^
-||k-tozluxury.shop^
 ||k.iinfo.cz^
 ||k.intellitxt.com^
 ||k1.karbilyazilim.com^
@@ -239896,6 +240209,7 @@ analytics-*.aasaam.com
 ||klclick1.com^
 ||klefigaro.fr^
 ||kleinfelder.fr^
+||klelnanzeigen-deutch.confirm542351.info^
 ||klik.blog^
 ||klikasz-i-masz.com^
 ||klikk.linkpulse.com^
@@ -242794,6 +243108,7 @@ analytics-*.aasaam.com
 ||oj.amuletrisquee.cfd^
 ||oj.likewut.net^
 ||ojbkmcsdx.xyz^
+||ojlkimed.vip^
 ||ojqbnqdwycws.com^
 ||ojwoqdpiwdt.com^
 ||ok-11-cai.cc^
@@ -245150,7 +245465,6 @@ analytics-*.aasaam.com
 ||scalemonk.com^
 ||scambiobanner.aruba.it^
 ||scannapp.xyz^
-||scanoe.info^
 ||scarcecard.com^
 ||scarcehepatitis.com^
 ||scaredswing.com^
@@ -245746,6 +246060,7 @@ analytics-*.aasaam.com
 ||shareman.xyz^
 ||sharepointads.com^
 ||shares-cloud.com^
+||sharkdrizzle.com^
 ||shatershepeleve.com^
 ||shaughixefooz.net^
 ||shbdyx.com^
@@ -246207,6 +246522,7 @@ analytics-*.aasaam.com
 ||speraspace.com^
 ||spexjs.com^
 ||spezialreporte.de^
+||spherebranch.com^
 ||sphinxillbred.com^
 ||spidertrippingwisplike.com^
 ||spikereekvelocity.com^
@@ -246715,6 +247031,7 @@ analytics-*.aasaam.com
 ||sunhe.jinr.ru^
 ||sunmaker.com^
 ||sunny.oewabox.at^
+||sunnybutton.me^
 ||sunrise-brink.net^
 ||sunriseoutdoor.cn^
 ||sunsetdnsnow.com^
@@ -247107,7 +247424,6 @@ analytics-*.aasaam.com
 ||terricole.fr^
 ||terverystaio.info^
 ||teslacar.io^
-||teslax2claim.org^
 ||test-tns-no.tns-cs.net^
 ||test.gutir.ru^
 ||test.ishvara-yoga.com^
@@ -248599,7 +248915,6 @@ analytics-*.aasaam.com
 ||viglink.fr^
 ||vihppjk.cn^
 ||viiadr.com^
-||viieuvkf.com^
 ||vijnhyru.xyz^
 ||vilagfigyelo.com^
 ||vilaghelyzete.blogspot.com^
@@ -248662,6 +248977,7 @@ analytics-*.aasaam.com
 ||vivaclix.com^
 ||vivalife.fr^
 ||vivgilance.fr^
+||vividcheese.com^
 ||vivvuvkra.com^
 ||vizacasa.xyz^
 ||vizjer-pl.pl^
